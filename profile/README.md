@@ -1,72 +1,31 @@
-<p align="center">                                                        
-    <img src="../LinkedIn cover.svg" alt="LiquidOS Cover" />                
-</p>                                                                      
-                                                                            
----                                                                       
+<h1 align="center">
+  <img src="../logo.svg" width="64" alt="" /><br />
+  LiquidOS
+</h1>
 
-## LiquidOS
+<p align="center">A personal operating system that adapts to you.</p>
 
-The sovereign runtime for autonomous agents. LiquidOS is a Rust-native
-orchestration runtime designed for high-stakes environments — where
-security, deterministic execution, and governance are non-negotiable.
+Imagine asking, *“What do I need for tomorrow’s meetings?”* Your calendar,
+notes, and project files come together in one view. Ask for just the open
+questions and that view becomes a checklist.
 
-We provide the hard security, multi-layer sandboxing, and policy
-enforcement that Python and TypeScript frameworks can't touch.
+We’re building LiquidOS as an open-source operating system. Our goal is to
+let agents work while you’re away and resume after a restart. You decide
+which apps and files each agent can access.
 
-## What We Build
+## Build with AutoAgents
 
-[**AutoAgents**](https://github.com/liquidos-ai/AutoAgents) — Open-source Rust agent framework for building reliable,
-production-grade agent systems.
+[**AutoAgents**](https://github.com/liquidos-ai/AutoAgents) is our open-source
+Rust framework for building and coordinating AI agents. Connect local or
+cloud models, run tools in a WebAssembly sandbox, and trace agent activity
+with OpenTelemetry.
 
-[**Odyssey**](https://github.com/liquidos-ai/Odyssey) — Open-source bundle first agent runtime for sharing, building and running agents.
-
-[**FastLLM**](https://github.com/liquidos-ai/FastLLM) — Open-source Rust LLM Gateway SDK with Local Model Support.
-
----
-
-## Core Capabilities
-
-- **Governance-as-Code** — Built-in human-in-the-loop controls and policy
-enforcement at the runtime level
-- **OpenTelemetry Tracing** — Native agent tracing with deterministic
-audit trails
-- **Edge-Native** — Fast, lightweight orchestration for Jetson, Raspberry
-Pi, ARM, and beyond
-- **Memory-Safe by Default** — Rust core eliminates runtime crashes,
-undefined behavior, and GC pauses
+[Documentation](https://liquidos-ai.github.io/AutoAgents/) ·
+[Examples](https://github.com/liquidos-ai/AutoAgents/tree/main/examples) ·
+[Contributing](https://github.com/liquidos-ai/AutoAgents/blob/main/CONTRIBUTING.md)
 
 ---
 
-## Who This Is For
-
-**Developers** — Build local agents that index your code, emails, and
-sensitive files. 100% local execution with hard-sandboxed tools.
-
-**Enterprise** — OpenTelemetry-native agent tracing with deterministic
-audit trails and cryptographically signed logs. Replace Shadow AI with a
-hardened execution plane.
-
-**Robotics & Embedded** — Fast, lightweight orchestration for edge
-devices. Rust-native safety prevents rogue instruction errors at the
-hardware boundary.
-
----
-
-## Get Involved
-
-We're looking for contributors, early adopters, and partners building the
-next generation of agent infrastructure.
-
-- Browse our repos and open an issue
-- Star the projects if you find them useful
-- Reach out if you're building agents, devtools, or AI-native
-infrastructure
-
----
-
-## Contact
-
-Website: [liquidos.ai](https://liquidos.ai)
-
-Creator: Sai Vishwak Korimerla — [Email](mailto:saivishwak40@gmail.com) /
-[LinkedIn](https://www.linkedin.com/in/sai-vishwak-korimerla/)
+[liquidos.ai](https://liquidos.ai) ·
+[LinkedIn](https://www.linkedin.com/company/liquidosai/) ·
+[vishwak@liquidos.ai](mailto:vishwak@liquidos.ai)
